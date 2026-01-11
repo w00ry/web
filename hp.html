@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HP Laptoplar - Vatan Computer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container navbar">
+            <div class="logo">
+                <a href="index.html" style="text-decoration:none; color:inherit;">
+                    <h1>VATAN<span>COMPUTER</span></h1>
+                </a>
+            </div>
+            <nav class="nav-links" id="navLinks">
+                <div class="nav-item">
+                    <a href="index.html" class="active">Ana Sayfa</a>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="telefon.html">Telefon <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="apple.html">Apple iPhone</a>
+                        <a href="samsung.html">Samsung</a>
+                        <a href="oppo.html">Oppo</a>
+                        <a href="vivo.html">Vivo</a>
+                        <a href="xiaomi.html">Xiaomi (Mi)</a>
+                        <a href="huawei.html">Huawei</a>
+                        <a href="general-mobile.html">General Mobile</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="bilgisayar.html">Bilgisayar <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="macbook.html">MacBook</a>
+                        <a href="asus.html">Asus</a>
+                        <a href="lenovo.html">Lenovo</a>
+                        <a href="hp.html">HP</a>
+                        <a href="msi.html">MSI Gaming</a>
+                        <a href="casper.html">Casper</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="aksesuarlar.html">Aksesuarlar <i class="fa-solid fa-chevron-down"></i></a>
+
+                </div>
+
+                <div class="nav-item">
+                    <a href="iletisim.html">İletişim</a>
+                </div>
+            </nav>
+
+            <div class="header-icons">
+                <div class="search-container">
+                    <i class="fa-solid fa-magnifying-glass search-icon" onclick="toggleSearch()"></i>
+                    <div class="search-box" id="searchBox">
+                        <input type="text" id="searchInput" placeholder="Ürün, kategori veya marka ara..."
+                            onkeyup="filterProducts()">
+                        <div class="search-results" id="searchResults">
+                        </div>
+                    </div>
+                </div>
+                <div class="cart-btn" onclick="toggleCart()">
+                    <a href="sepet.html" style="color: aliceblue;" class="fa-solid fa-cart-shopping"></a>
+                    <span id="cart-count">0</span>
+                </div>
+                <div class="menu-toggle" id="mobile-menu">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="products container" style="margin-top: 140px;">
+        <div class="section-header">
+            <h2>HP Notebook Modelleri</h2>
+            <p>Performans, şıklık ve güvenilirlik.</p>
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-card">
+                <div class="badge">Çok Satan</div>
+                <img src="img/HP Victus 16.png" alt="HP Victus 16">
+                <div class="product-info">
+                    <h3>HP Victus 16</h3>
+                    <p class="desc">i5 13500H, RTX 4060, 144Hz</p>
+                    <div class="price-row">
+                        <span class="price">34.999 ₺</span>
+                        <button class="add-cart"
+                            onclick="addToCart('HP Victus 16', 34999, 'https://placehold.co/100x100/f5f5f7/333?text=HP+Victus+16')">Sepete
+                            Ekle</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="badge">Efsane</div>
+                <img src="img/HP Omen 17.png" alt="HP Omen">
+                <div class="product-info">
+                    <h3>HP Omen 17</h3>
+                    <p class="desc">i7 13700HX, RTX 4080, 32GB RAM</p>
+                    <div class="price-row">
+                        <span class="price">89.999 ₺</span>
+                        <button class="add-cart"
+                            onclick="addToCart('HP Omen 17', 89999, 'https://placehold.co/100x100/f5f5f7/333?text=HP+Omen')">Sepete
+                            Ekle</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="badge indirim">Fırsat</div>
+                <img src="img/HP 15-FC0059NT.png" alt="HP 15 Laptop">
+                <div class="product-info">
+                    <h3>HP 15-FC0059NT</h3>
+                    <p class="desc">Ryzen 5 İşlemci, Günlük Kullanım</p>
+                    <div class="price-row">
+                        <span class="price">13.999 ₺</span>
+                        <button class="add-cart"
+                            onclick="addToCart('HP 15-FC0059NT', 13999, 'https://placehold.co/100x100/f5f5f7/333?text=HP+15')">Sepete
+                            Ekle</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>Vatan Computer</h3>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Vatan Computer.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

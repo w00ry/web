@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asus Laptoplar - Vatan Computer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+     <header>
+        <div class="container navbar">
+            <div class="logo">
+                <a href="index.html" style="text-decoration:none; color:inherit;">
+                    <h1>VATAN<span>COMPUTER</span></h1>
+                </a>
+            </div>
+            <nav class="nav-links" id="navLinks">
+                <div class="nav-item">
+                    <a href="index.html" class="active">Ana Sayfa</a>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="telefon.html">Telefon <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="apple.html">Apple iPhone</a>
+                        <a href="samsung.html">Samsung</a>
+                        <a href="oppo.html">Oppo</a>
+                        <a href="vivo.html">Vivo</a>
+                        <a href="xiaomi.html">Xiaomi (Mi)</a>
+                        <a href="huawei.html">Huawei</a>
+                        <a href="general-mobile.html">General Mobile</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="bilgisayar.html">Bilgisayar <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="macbook.html">MacBook</a>
+                            <a href="asus.html">Asus</a>
+                            <a href="lenovo.html">Lenovo</a>
+                            <a href="hp.html">HP</a>
+                            <a href="msi.html">MSI Gaming</a>
+                            <a href="casper.html">Casper</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="aksesuarlar.html">Aksesuarlar <i class="fa-solid fa-chevron-down"></i></a>
+                    
+                </div>
+
+                <div class="nav-item">
+                    <a href="iletisim.html">İletişim</a>
+                </div>
+            </nav>
+
+            <div class="header-icons">
+                <div class="search-container">
+                    <i class="fa-solid fa-magnifying-glass search-icon" onclick="toggleSearch()"></i>
+                    <div class="search-box" id="searchBox">
+                        <input type="text" id="searchInput" placeholder="Ürün, kategori veya marka ara..."
+                            onkeyup="filterProducts()">
+                        <div class="search-results" id="searchResults">
+                        </div>
+                    </div>
+                </div>
+                <div class="cart-btn" onclick="toggleCart()">
+                    <a href="sepet.html" style="color: aliceblue;" class="fa-solid fa-cart-shopping"></a>
+                    <span id="cart-count">0</span>
+                </div>
+                <div class="menu-toggle" id="mobile-menu">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="products container" style="margin-top: 140px;">
+        <div class="section-header">
+            <h2>Asus Notebooklar</h2>
+            <p>Oyun ve iş dünyasının güçlü oyuncusu.</p>
+        </div>
+
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="badge">Oyun</div>
+                <img src="img/Asus TUF Gaming F15.png" alt="Asus TUF">
+                <div class="product-info">
+                    <h3>Asus TUF Gaming F15</h3>
+                    <p class="desc">i7 13. Nesil, RTX 4050, 16GB RAM</p>
+                    <div class="price-row">
+                        <span class="price">32.999 ₺</span>
+                        <button class="add-cart"
+                            onclick="addToCart('Asus TUF Gaming F15', 32999, 'https://placehold.co/100x100/f5f5f7/333?text=TUF+Gaming')">Sepete
+                            Ekle</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="img/Asus ZenBook 14 OLED.png" alt="ZenBook">
+                <div class="product-info">
+                    <h3>Asus ZenBook 14 OLED</h3>
+                    <p class="desc">Ultra İnce, 2.8K OLED Ekran</p>
+                    <div class="price-row">
+                        <span class="price">38.499 ₺</span>
+                        <button class="add-cart"
+                            onclick="addToCart('Asus ZenBook 14 OLED', 38499, 'https://placehold.co/100x100/f5f5f7/333?text=ZenBook+OLED')">Sepete
+                            Ekle</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="img/Asus ROG Strix G16.png" alt="ROG Strix">
+                <div class="product-info">
+                    <h3>Asus ROG Strix G16</h3>
+                    <p class="desc">i9 İşlemci, RTX 4070, 240Hz</p>
+                    <div class="price-row">
+                        <span class="price">74.999 ₺</span>
+                        <button class="add-cart"
+                            onclick="addToCart('Asus ROG Strix G16', 74999, 'https://placehold.co/100x100/f5f5f7/333?text=ROG+Strix')">Sepete
+                            Ekle</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>Vatan Computer</h3>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Vatan Computer.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

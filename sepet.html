@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sepetim - Vatan Computer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+     <header>
+        <div class="container navbar">
+            <div class="logo">
+                <a href="index.html" style="text-decoration:none; color:inherit;">
+                    <h1>VATAN<span>COMPUTER</span></h1>
+                </a>
+            </div>
+            <nav class="nav-links" id="navLinks">
+                <div class="nav-item">
+                    <a href="index.html" class="active">Ana Sayfa</a>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="telefon.html">Telefon <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="apple.html">Apple iPhone</a>
+                        <a href="samsung.html">Samsung</a>
+                        <a href="oppo.html">Oppo</a>
+                        <a href="vivo.html">Vivo</a>
+                        <a href="xiaomi.html">Xiaomi (Mi)</a>
+                        <a href="huawei.html">Huawei</a>
+                        <a href="general-mobile.html">General Mobile</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="bilgisayar.html">Bilgisayar <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="macbook.html">MacBook</a>
+                            <a href="asus.html">Asus</a>
+                            <a href="lenovo.html">Lenovo</a>
+                            <a href="hp.html">HP</a>
+                            <a href="msi.html">MSI Gaming</a>
+                            <a href="casper.html">Casper</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="aksesuarlar.html">Aksesuarlar <i class="fa-solid fa-chevron-down"></i></a>
+                    
+                </div>
+
+                <div class="nav-item">
+                    <a href="iletisim.html">İletişim</a>
+                </div>
+            </nav>
+
+            <div class="header-icons">
+                <div class="search-container">
+                    <i class="fa-solid fa-magnifying-glass search-icon" onclick="toggleSearch()"></i>
+                    <div class="search-box" id="searchBox">
+                        <input type="text" id="searchInput" placeholder="Ürün, kategori veya marka ara..."
+                            onkeyup="filterProducts()">
+                        <div class="search-results" id="searchResults">
+                        </div>
+                    </div>
+                </div>
+                <div class="cart-btn" onclick="toggleCart()">
+                    <a href="sepet.html" style="color: aliceblue;" class="fa-solid fa-cart-shopping"></a>
+                    <span id="cart-count">0</span>
+                </div>
+                <div class="menu-toggle" id="mobile-menu">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section class="cart-page container">
+        <h2 class="page-title">Sepetim </h2>
+
+        <div class="cart-container">
+            <div class="cart-items">
+            </div>
+            <div class="cart-summary">
+                <h3>Sipariş Özeti</h3>
+                <div class="summary-row">
+                    <span>Ara Toplam</span>
+                    <span id="subtotal">66.998 ₺</span>
+                </div>
+                <div class="summary-row">
+                    <span>Kargo</span>
+                    <span class="free-shipping">Ücretsiz</span>
+                </div>
+                <hr>
+                <div class="summary-row total">
+                    <span>Toplam</span>
+                    <span id="grand-total">66.998 ₺</span>
+                </div>
+                <button class="checkout-btn" onclick="saveAndGoToCheckout()">
+                    Alışverişi Tamamla <i class="fa-solid fa-chevron-right"></i>
+                </button>
+                <div class="secure-info">
+                    <i class="fa-solid fa-shield-halved"></i> Güvenli Alışveriş
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>Vatan Computer</h3>
+                <p>Teknolojiyi takip etmek artık bir ayrıcalık olmaktan çıkıp, günlük hayatın bir gereği haline geldi.
+                </p>
+            </div>
+            <div class="footer-col">
+                <h3>Hızlı Linkler</h3>
+                <ul>
+                    <li><a href="#">Hakkımızda</a></li>
+                    <li><a href="#">Mağazalar</a></li>
+                    <li><a href="#">İletişim</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Bizi Takip Edin</h3>
+                <div class="socials">
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Vatan Computer - Tüm Hakları Saklıdır.</p>
+        </div>
+
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lenovo Laptoplar - Vatan Computer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container navbar">
+            <div class="logo">
+                <a href="index.html" style="text-decoration:none; color:inherit;">
+                    <h1>VATAN<span>COMPUTER</span></h1>
+                </a>
+            </div>
+            <nav class="nav-links" id="navLinks">
+                <div class="nav-item">
+                    <a href="index.html" class="active">Ana Sayfa</a>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="telefon.html">Telefon <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="apple.html">Apple iPhone</a>
+                        <a href="samsung.html">Samsung</a>
+                        <a href="oppo.html">Oppo</a>
+                        <a href="vivo.html">Vivo</a>
+                        <a href="xiaomi.html">Xiaomi (Mi)</a>
+                        <a href="huawei.html">Huawei</a>
+                        <a href="general-mobile.html">General Mobile</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="bilgisayar.html">Bilgisayar <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="macbook.html">MacBook</a>
+                        <a href="asus.html">Asus</a>
+                        <a href="lenovo.html">Lenovo</a>
+                        <a href="hp.html">HP</a>
+                        <a href="msi.html">MSI Gaming</a>
+                        <a href="casper.html">Casper</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="aksesuarlar.html">Aksesuarlar <i class="fa-solid fa-chevron-down"></i></a>
+
+                </div>
+
+                <div class="nav-item">
+                    <a href="iletisim.html">İletişim</a>
+                </div>
+            </nav>
+
+            <div class="header-icons">
+                <div class="search-container">
+                    <i class="fa-solid fa-magnifying-glass search-icon" onclick="toggleSearch()"></i>
+                    <div class="search-box" id="searchBox">
+                        <input type="text" id="searchInput" placeholder="Ürün, kategori veya marka ara..."
+                            onkeyup="filterProducts()">
+                        <div class="search-results" id="searchResults">
+                        </div>
+                    </div>
+                </div>
+                <div class="cart-btn" onclick="toggleCart()">
+                    <a href="sepet.html" style="color: aliceblue;" class="fa-solid fa-cart-shopping"></a>
+                    <span id="cart-count">0</span>
+                </div>
+                <div class="menu-toggle" id="mobile-menu">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="products container" style="margin-top: 140px;">
+        <div class="section-header">
+            <h2>Lenovo Dünyası</h2>
+            <p>İş, oyun ve yaratıcılık için akıllı teknoloji.</p>
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-card">
+                <div class="badge">Oyun</div>
+                <img src="img/Lenovo LOQ 15IAX9.png" alt="Lenovo LOQ">
+                <div class="product-info">
+                    <h3>Lenovo LOQ 15IAX9</h3>
+                    <p class="desc">i5 12. Nesil, RTX 4050, 16GB RAM</p>
+                    <div class="price-row">
+                        <span class="price">27.999 ₺</span>
+                        <button class="add-cart"
+                            onclick="addToCart('Lenovo LOQ 15IAX9', 27999, 'https://placehold.co/100x100/f5f5f7/333?text=Lenovo+LOQ')">Sepete
+                            Ekle</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="badge">Premium</div>
+                <img src="img/Lenovo Legion Pro 5.png" alt="Lenovo Legion">
+                <div class="product-info">
+                    <h3>Lenovo Legion Pro 5</h3>
+                    <p class="desc">i9 14900HX, RTX 4070, 32GB RAM</p>
+                    <div class="price-row">
+                        <span class="price">79.999 ₺</span>
+                        <button class="add-cart"
+                            onclick="addToCart('Lenovo Legion Pro 5', 79999, 'https://placehold.co/100x100/f5f5f7/333?text=Legion+Pro')">Sepete
+                            Ekle</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="img/Lenovo IdeaPad Slim 3.png" alt="Lenovo IdeaPad">
+                <div class="product-info">
+                    <h3>Lenovo IdeaPad Slim 3</h3>
+                    <p class="desc">i5 İşlemci, Hafif Tasarım, Gri</p>
+                    <div class="price-row">
+                        <span class="price">16.499 ₺</span>
+                        <button class="add-cart"
+                            onclick="addToCart('Lenovo IdeaPad Slim 3', 16499, 'https://placehold.co/100x100/f5f5f7/333?text=IdeaPad+Slim')">Sepete
+                            Ekle</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>Vatan Computer</h3>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Vatan Computer.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

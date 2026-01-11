@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telefon Modelleri - Vatan Computer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <div class="logo">
+                <a href="index.html" style="color:white;"><h1>VATAN<span>COMPUTER</span></h1></a>
+            </div>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Ana Sayfa</a>
+                
+                <div class="dropdown">
+                    <a href="login-telefon.html" class="active dropbtn">Telefon <i class="fa-solid fa-chevron-down" style="font-size:10px;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="#">Apple (iPhone)</a>
+                        <a href="#">Samsung</a>
+                        <a href="#">Oppo</a>
+                        <a href="#">Vivo</a>
+                        <a href="#">Xiaomi (Mi)</a>
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <a href="login-bilgisayar.html" class="dropbtn">Bilgisayar</a>
+                    <div class="dropdown-content">
+                        <a href="#">MacBook</a>
+                        <a href="#">Asus</a>
+                        <a href="#">Lenovo</a>
+                        <a href="#">MSI</a>
+                    </div>
+                </div>
+
+                <a href="login-aksesuar.html">Aksesuarlar</a>
+                <a href="login-iletisim.html">İletişim</a>
+            </nav>
+            <div class="header-icons">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <div class="cart-btn" onclick="toggleCart()">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span id="cart-count">0</span>
+                </div>
+                <div class="menu-toggle" id="mobile-menu">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" style="background-image: url('img/hero-akilli-1200x500.png');">
+        <div class="hero-content">
+            <h2>Mobil Dünyayı Keşfet</h2>
+            <p>En yeni iPhone, Samsung ve Android modelleri burada.</p>
+        </div>
+    </section>
+
+    <section class="products container">
+        <div class="section-header">
+            <h2>Akıllı Telefonlar</h2>
+        </div>
+        
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="badge">Yeni</div>
+                <img src="https://placehold.co/300x300/f5f5f7/333?text=iPhone+15" alt="iPhone 15">
+                <div class="product-info">
+                    <h3>iPhone 15</h3>
+                    <p class="desc">A16 Bionic çip, Dinamik Ada.</p>
+                    <div class="price-row">
+                        <span class="price">54.999 ₺</span>
+                        <button class="add-cart" onclick="addToCart()">Sepete Ekle</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://placehold.co/300x300/f5f5f7/333?text=Samsung+S24" alt="Samsung S24">
+                <div class="product-info">
+                    <h3>Samsung Galaxy S24</h3>
+                    <p class="desc">Yapay zeka desteği ile.</p>
+                    <div class="price-row">
+                        <span class="price">46.999 ₺</span>
+                        <button class="add-cart" onclick="addToCart()">Sepete Ekle</button>
+                    </div>
+                </div>
+            </div>
+
+             <div class="product-card">
+                <div class="badge indirim">%5</div>
+                <img src="https://placehold.co/300x300/f5f5f7/333?text=Xiaomi+13T" alt="Xiaomi">
+                <div class="product-info">
+                    <h3>Xiaomi 13T Pro</h3>
+                    <p class="desc">Leica Profesyonel Kamera.</p>
+                    <div class="price-row">
+                        <span class="price">32.499 ₺</span>
+                        <button class="add-cart" onclick="addToCart()">Sepete Ekle</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>Vatan Computer</h3>
+                <p>Güvenilir teknoloji alışverişinin adresi.</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Vatan Computer - Tüm Hakları Saklıdır.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

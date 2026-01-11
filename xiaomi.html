@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xiaomi Telefonlar - Vatan Computer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+     <header>
+        <div class="container navbar">
+            <div class="logo">
+                <a href="index.html" style="text-decoration:none; color:inherit;">
+                    <h1>VATAN<span>COMPUTER</span></h1>
+                </a>
+            </div>
+            <nav class="nav-links" id="navLinks">
+                <div class="nav-item">
+                    <a href="index.html" class="active">Ana Sayfa</a>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="telefon.html">Telefon <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="apple.html">Apple iPhone</a>
+                        <a href="samsung.html">Samsung</a>
+                        <a href="oppo.html">Oppo</a>
+                        <a href="vivo.html">Vivo</a>
+                        <a href="xiaomi.html">Xiaomi (Mi)</a>
+                        <a href="huawei.html">Huawei</a>
+                        <a href="general-mobile.html">General Mobile</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="bilgisayar.html">Bilgisayar <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="macbook.html">MacBook</a>
+                            <a href="asus.html">Asus</a>
+                            <a href="lenovo.html">Lenovo</a>
+                            <a href="hp.html">HP</a>
+                            <a href="msi.html">MSI Gaming</a>
+                            <a href="casper.html">Casper</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="aksesuarlar.html">Aksesuarlar <i class="fa-solid fa-chevron-down"></i></a>
+                    
+                </div>
+
+                <div class="nav-item">
+                    <a href="iletisim.html">İletişim</a>
+                </div>
+            </nav>
+
+            <div class="header-icons">
+                <div class="search-container">
+                    <i class="fa-solid fa-magnifying-glass search-icon" onclick="toggleSearch()"></i>
+                    <div class="search-box" id="searchBox">
+                        <input type="text" id="searchInput" placeholder="Ürün, kategori veya marka ara..."
+                            onkeyup="filterProducts()">
+                        <div class="search-results" id="searchResults">
+                        </div>
+                    </div>
+                </div>
+                <div class="cart-btn" onclick="toggleCart()">
+                    <a href="sepet.html" style="color: aliceblue;" class="fa-solid fa-cart-shopping"></a>
+                    <span id="cart-count">0</span>
+                </div>
+                <div class="menu-toggle" id="mobile-menu">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="products container" style="margin-top: 140px;">
+        <div class="section-header">
+            <h2>Xiaomi Modelleri</h2>
+            <p>Fiyat/Performans şampiyonu modeller.</p>
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-card" data-brand="xiaomi">
+                <img src="img/redmi-note13-300.png" alt="Xiaomi">
+                <div class="product-info">
+                    <h3>Xiaomi Redmi Note 13 Pro</h3>
+                    <p class="desc">200MP Kamera, 67W Şarj</p>
+                    <div class="price-row">
+                        <span class="price">18.499 ₺</span>
+                        <button class="add-cart"
+                            onclick="addToCart('Xiaomi Redmi Note 13 Pro', 18499, 'img/redmi-note13-100.png')">Sepete
+                            Ekle</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-brand="xiaomi">
+                <div class="badge">Yeni</div>
+                <img src="img/xiaomi-14-300.png" alt="Xiaomi 14">
+                <div class="product-info">
+                    <h3>Xiaomi 14 512GB</h3>
+                    <p class="desc">Leica Optik, Snapdragon 8 Gen 3</p>
+                    <div class="price-row">
+                        <span class="price">49.999 ₺</span>
+                        <button class="add-cart"
+                            onclick="addToCart('Xiaomi 14 512GB', 49999, 'img/xiaomi-14-100.png')">Sepete
+                            Ekle</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-brand="xiaomi">
+                <div class="badge">Oyun</div>
+                <img src="img/poco-x6-300.png" alt="POCO X6 Pro">
+                <div class="product-info">
+                    <h3>POCO X6 Pro 5G</h3>
+                    <p class="desc">Dimensity 8300 Ultra İşlemci</p>
+                    <div class="price-row">
+                        <span class="price">18.999 ₺</span>
+                        <button class="add-cart"
+                            onclick="addToCart('POCO X6 Pro 5G', 18999, 'img/poco-x6-100.png')">Sepete
+                            Ekle</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>Vatan Computer</h3>
+                <p>Teknolojiyi takip etmek artık bir ayrıcalık olmaktan çıkıp, günlük hayatın bir gereği haline geldi.
+                </p>
+            </div>
+            <div class="footer-col">
+                <h3>Hızlı Linkler</h3>
+                <ul>
+                    <div class="nav-item dropdown">
+                        <div class="nav-item dropdown">
+                            <a href="bilgisayar.html">Bilgisayar <i class="fa-solid fa-chevron-down"></i></a>
+                            <div class="dropdown-menu">
+                                <a href="macbook.html">MacBook</a>
+                                <a href="asus.html">Asus</a>
+                                <a href="lenovo.html">Lenovo</a>
+                                <a href="hp.html">HP</a>
+                                <a href="msi.html">MSI Gaming</a>
+                                <a href="casper.html">Casper</a>
+                            </div>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Bizi Takip Edin</h3>
+                <div class="socials">
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Vatan Computer - Tüm Hakları Saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aksesuar Mağaza Girişi</title>
+    <style>
+        body {
+            background-color: #eef2f5;
+            font-family: 'Helvetica Neue', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            width: 100%;
+            max-width: 320px;
+            text-align: center;
+            border-top: 5px solid #ffc107; /* Aksesuar vurgu rengi */
+        }
+
+        .logo-area {
+            width: 60px;
+            height: 60px;
+            background: #f0f0f0;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: #003399;
+        }
+
+        h3 { margin: 0 0 5px; color: #333; }
+        p { margin: 0 0 25px; color: #888; font-size: 0.9rem; }
+
+        input {
+            width: 100%;
+            padding: 12px 15px;
+            margin-bottom: 15px;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            background: #fafafa;
+            box-sizing: border-box;
+            transition: 0.3s;
+        }
+
+        input:focus {
+            background: white;
+            border-color: #ffc107;
+            outline: none;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #333;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        button:hover { background: #000; }
+        
+        .footer-text { margin-top: 20px; font-size: 0.8rem; color: #aaa; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="logo-area">🎧</div>
+        <h3>Aksesuar Kulübü</h3>
+        <p>Devam etmek için giriş yapın</p>
+        <form>
+            <input type="text" placeholder="Kullanıcı Adı">
+            <input type="password" placeholder="Parola">
+            <button type="button">Giriş Yap</button>
+        </form>
+        <div class="footer-text">Vatan Computer Aksesuar Dünyası</div>
+    </div>
+</body>
+</html>
